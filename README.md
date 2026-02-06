@@ -1,1 +1,25 @@
 # TLQ
+This repository is the official implementation of [Rethinking Practical and Efficient Quantization Calibration for Vision-Language Models ](https://github.com/chairman-lu/TLQ/tree/main).
+
+## Method
+![method](./imgs/methods.png)
+Overview of our proposed **T**oken-level Importance-aware **L**ayer-wise **Q**uantization framework. 
+**(a)** Gradient-guided token selection identifies output-sensitive tokens for calibration, reducing token-agnostic bias from redundant tokens.
+**(b)** Quantization-exposed layer-wise calibration propagates quantized activations across layers to align calibration with the inference path. **(c)** Memory-efficient calibration under deployment constraints is achieved by decoupling layer-wise inference, scale computation, and loss evaluation across multiple GPUs, enabling calibration on three 24GB RTX3090 GPUs instead of a single 80GB A100.
+
+## Overall
+![overall](./imgs/visual.png)
+**Left**: TLQ is compared with three representative PTQ baselines across two vision–language models with three model scales under two quantization settings. TLQ achieves the highest percentage of FP16 accuracy retained after quantization across all settings, demonstrating strong stability. **Right**: Illustration of the hardware efficiency of the proposed framework, which reduces the requirement from a single 80GB A100 GPU to a practical setup using three 24GB RTX3090 GPUs.
+
+
+
+## Set up
+```
+git clone --recurse-submodules https://github.com/chairman-lu/TLQ.git
+cd TLQ
+```
+## Calibration
+comming soon
+## Evaluation
+comming soon
+## Citation
