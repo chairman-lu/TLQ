@@ -1,0 +1,6 @@
+[submodule "3rdparty/lmms-eval"]
+	path = 3rdparty/lmms-eval
+	url = https://github.com/LSY-noya/lmms-eval.git
+[submodule "3rdparty/LLaVA-NeXT"]
+	path = 3rdparty/LLaVA-NeXT
+	url = https://github.com/LSY-noya/LLaVA-NeXT.git

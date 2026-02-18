@@ -1,0 +1,33 @@
+# model
+model: qwen2_vl
+process_model: qwen2_vl
+model_args: pretrained=/home/disk/workspace/models/Qwen/Qwen2-VL-7B-Instruct
+
+# data
+n_samples: 128
+caption_path: /home/disk/workspace/data/ShareGPT4V/data/sharegpt4v/coco_caption.json
+image_folder: /home/disk/workspace/data/ShareGPT4V/data
+
+# method
+method: tlq  
+grad_threshold: 0.5
+catch_grad_mode: top_k 
+pass_quantized_act: True
+w_bit: 4
+a_bit: 8
+quant_type: pseudo    
+run_process: False
+
+# save
+save_scale_path: scale_cache/qwen2-VL-7B-w4a8-tlq.pt
+
+# speed test
+test_speed: False
+test_batch_size: 1
+test_prefill_seq_len: 2048
+test_decode_steps: 10
+
+# accuracy test
+test_accuracy: True
+tasks: mmmu_val     # select one or many from ['mmmu_val', 'seedbench', 'ocrbench', 'vizwiz_vqa_val', 'scienceqa', 'textvqa_val', 'docvqa_val', 'seedbench_2_plus', 'chartqa', 'mme', 'mme_realworld', 'mme_realworld_cn']
+output_path: ./log/

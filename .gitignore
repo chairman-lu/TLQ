@@ -1,0 +1,14 @@
+scale_cache/
+*__pycache__/
+log/
+test/
+test_tensor.pt
+vis/
+test_layer_quant.pt
+output.txt
+output2.txt
+output_save.txt
+activations/
+run.sh
+run2.sh
+run3.sh

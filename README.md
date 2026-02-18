@@ -1,5 +1,5 @@
 # TLQ
-This repository is the official implementation of [Rethinking Practical and Efficient Quantization Calibration for Vision-Language Models ](https://github.com/chairman-lu/TLQ/tree/main).
+This repository is the official implementation of [Rethinking Practical and Efficient Quantization Calibration for Vision-Language Models ](https://arxiv.org/abs/2602.07899).
 
 ## Method
 ![method](./imgs/methods.png)
@@ -19,7 +19,13 @@ git clone --recurse-submodules https://github.com/chairman-lu/TLQ.git
 cd TLQ
 ```
 ## Calibration
-comming soon
+```
+python3 -W ignore quant.py \
+    --config configs/LLaVA-onevision-05B/7b_weight_activation.yaml
+```
 ## Evaluation
-comming soon
+```
+python3 -W ignore quant.py \
+    --config configs/LLaVA-onevision-05B/eval1.yaml
+```
 ## Citation

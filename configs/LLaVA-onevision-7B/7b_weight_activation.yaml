@@ -1,0 +1,33 @@
+# model
+model: llava_onevision
+process_model: llava_onevision
+model_args: pretrained=/home/disk/workspace/models/LLaVA-OneVision/LLaVA-OneVision-qwen2-7b-ov
+
+# data
+n_samples: 128
+caption_path: /home/disk/workspace/data/ShareGPT4V/data/sharegpt4v/coco_caption.json
+image_folder: /home/disk/workspace/data/ShareGPT4V/data
+
+# method
+method: tlq  
+grad_threshold: 0.5  
+catch_grad_mode: topk
+pass_quantized_act: True
+w_bit: 4
+a_bit: 8
+quant_type: pseudo    
+run_process: True
+
+# save
+save_scale_path: scale_cache/llava-ov-7B-w4a8-tlq.pt
+
+# speed test
+test_speed: False
+test_batch_size: 1
+test_prefill_seq_len: 2048
+test_decode_steps: 10
+
+# accuracy test
+test_accuracy: True
+tasks: mmmu_val    
+output_path: ./log/
