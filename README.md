@@ -17,6 +17,9 @@ Overview of our proposed **T**oken-level Importance-aware **L**ayer-wise **Q**ua
 ```
 git clone --recurse-submodules https://github.com/chairman-lu/TLQ.git
 cd TLQ
+conda create -n tlq python=3.10
+conda activate tlq
+bash set_env.sh
 ```
 ## Calibration
 ```
