@@ -32,3 +32,20 @@ python3 -W ignore quant.py \
     --config configs/LLaVA-onevision-05B/eval1.yaml
 ```
 ## Citation
+```
+@article{shang2026tlq,
+  title={Rethinking Practical and Efficient Quantization Calibration for Vision-Language Models},
+  author={Shang, Zhenhao and Jing, Haizhao and Wei, Guoting and Zhang, Haokui and Xiao, Rong and Gao, Jianqing and Wang, Peng},
+  journal={arXiv preprint arXiv:2602.07899},
+  year={2026}
+}
+```
+## Acknowledgement
+This repository is partially built upon:
+- https://github.com/thu-nics/MBQ
+
+We thank the original authors for their contributions.
+
+## Contact us
+- Zhenhao Shang: shangzhenhao@mail.nwpu.edu.cn
+- Haizhao Jing: haizhao_jing@mail.nwpu.edu.cn
